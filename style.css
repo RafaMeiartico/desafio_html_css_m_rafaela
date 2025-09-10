@@ -1,0 +1,78 @@
+/*Fonte utilizada*/
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+}
+
+h1 {
+    position: absolute;
+    z-index: -1;
+    opacity: 0;
+}
+
+body {
+    background-color: #9575CD;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    width: 500px;
+    height: auto;
+    background-color: #fff;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+h2{
+    font-family: "Shadows Into Light", cursive;
+    color: #673AB7;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.entrada-calculo {
+    width: 100%;
+    min-height: 35px;
+    padding: 5px;
+
+    display: flex;
+    justify-content: center;
+    text-align: start;
+
+    font-family: "Shadows Into Light", cursive;
+    border: 3px solid #673AB7;
+}
+
+main > button{
+width: 80%;
+height: 30px;
+
+background-color: #673AB7;
+border: none;
+color: #fff;    
+
+font-family: "Shadows Into Light", cursive;
+
+}
+
+main > p {
+    font-family: "Shadows Into Light", cursive;
+    text-align: center;
+}
